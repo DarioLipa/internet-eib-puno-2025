@@ -34,7 +34,7 @@ proyecto/
 | Entrega | Producto | Ubicación / Enlace |
 | :--- | :--- | :--- |
 | **E1 · Propuesta** | Documento de propuesta, fuentes, diccionario inicial, OSEMN y contrato | [reports/E1_Propuesta_Equipo7.pdf](reports/E1_Propuesta_Equipo7.pdf) |
-| **E2 · Datos limpios** | Limpieza, consolidación por `CODLOCAL`, integración y bitácora | [notebooks/E2_Limpieza_Equipo7.ipynb](notebooks/E2_Limpieza_Equipo7.ipynb) · [Abrir en Google Colab](https://colab.research.google.com/drive/1e-ZkSOxwFfa8ksxebBlIX_jOMG8eSgdL) |
+| **E2 · Datos limpios** | Limpieza, consolidación por `CODLOCAL`, integración y bitácora | [notebooks/E2_Limpieza_Equipo7.ipynb](notebooks/E2_Limpieza_Equipo7.ipynb) · [Abrir en Google Colab](https://colab.research.google.com/drive/1ampjK7q-6a-W6bcPZvJPbyeXMg2-OJjX?usp=sharing) |
 
 ### Salidas generadas en E2 (`data/processed/`)
 - `datos_limpios.csv`: 3,453 locales educativos EIB de Puno (inicial jardín/cuna-jardín, primaria y secundaria) y 22 variables.
