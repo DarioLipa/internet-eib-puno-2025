@@ -1,0 +1,26 @@
+﻿Problema encontrado,Filas afectadas,Decisión tomada,Justificación
+Duplicados exactos EIB,0,Eliminar,Evitar repetir el mismo registro seleccionado.
+Duplicados exactos censales,0,Eliminar,Evitar repetir el mismo registro seleccionado.
+Registros fuera de Puno o sin departamento,24285,Excluir,Delimitación territorial.
+Servicios no activos o sin estado,415,Excluir,Se estudian servicios activos.
+Nivel o modalidad fuera del alcance,847,Excluir,"Inicial jardín/cuna-jardín, primaria y secundaria."
+Servicios sin CODLOCAL válido,0,Excluir,No pueden vincularse al censo.
+Servicios sin código modular válido,0,Conservar local; no contar código modular faltante,No asignar identificadores ficticios.
+Servicios agrupados en locales,88,Consolidar por CODLOCAL,Varios servicios pueden compartir el mismo local; no son duplicados erróneos.
+Locales sin lengua registrada,0,Conservar como faltante,No confundir ausencia de registro con cero lenguas.
+Locales sin código modular válido registrado,0,Marcar cantidad como faltante,Cero códigos verificados no implica ausencia de servicios.
+Censo sin CODLOCAL válido,0,Excluir,Clave de unión inválida.
+Duplicados censales tras normalizar,0,Eliminar,Equivalencia en las variables analizadas.
+Filas censales con CODLOCAL conflictivo,0,Excluir todos los registros conflictivos,No seleccionar arbitrariamente entre respuestas diferentes.
+Sin correspondencia censal,64,Excluir del análisis de internet,No equivale a ausencia del servicio.
+CODLOCAL censal conflictivo,0,Excluir del análisis de internet,No equivale a ausencia del servicio.
+P3230 sin respuesta válida,36,Excluir del análisis de internet,No equivale a ausencia del servicio.
+Faltantes en P3224,777,Conservar como faltante,No imputar respuestas ni asumir ausencia; revisar saltos del cuestionario.
+Atípicos IQR en n_servicios_eib,79,Conservar y revisar,Los conteos se obtuvieron de servicios y categorías registradas; un valor elevado puede ser válido.
+Atípicos IQR en n_niveles,79,Conservar y revisar,Los conteos se obtuvieron de servicios y categorías registradas; un valor elevado puede ser válido.
+Atípicos IQR en n_formas_eib,19,Conservar y revisar,Los conteos se obtuvieron de servicios y categorías registradas; un valor elevado puede ser válido.
+Atípicos IQR en n_lenguas_registradas,2,Conservar y revisar,Los conteos se obtuvieron de servicios y categorías registradas; un valor elevado puede ser válido.
+Atípicos IQR en n_servicios_eib,79,Conservar y revisar,Los conteos se obtuvieron de servicios y categorías registradas; un valor elevado puede ser válido.
+Atípicos IQR en n_niveles,79,Conservar y revisar,Los conteos se obtuvieron de servicios y categorías registradas; un valor elevado puede ser válido.
+Atípicos IQR en n_formas_eib,19,Conservar y revisar,Los conteos se obtuvieron de servicios y categorías registradas; un valor elevado puede ser válido.
+Atípicos IQR en n_lenguas_registradas,2,Conservar y revisar,Los conteos se obtuvieron de servicios y categorías registradas; un valor elevado puede ser válido.
