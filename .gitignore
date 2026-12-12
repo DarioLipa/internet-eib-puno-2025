@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Archivos censales descomprimidos (>100 MB, superan el límite de GitHub)
+*.dbf
+data/raw/51_Loc_lineal_1/
+
