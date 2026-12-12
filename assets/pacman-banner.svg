@@ -1,0 +1,245 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 130" width="840" height="130" role="img" aria-label="Fundamentos de Ciencia de Datos">
+  <defs>
+    <clipPath id="lane-clip">
+      <rect x="14" y="58" width="812" height="54" rx="8"/>
+    </clipPath>
+    <filter id="glow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="1.6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .title {
+      font-family: 'Courier New', Consolas, monospace;
+      font-size: 25px;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      fill: #FACC15;
+    }
+    .runner {
+      animation: moveAcross 8s linear infinite;
+    }
+    .jaw-top {
+      transform-box: fill-box;
+      transform-origin: 50% 100%;
+      animation: chompTop 0.16s ease-in-out infinite alternate;
+    }
+    .jaw-bot {
+      transform-box: fill-box;
+      transform-origin: 50% 0%;
+      animation: chompBot 0.16s ease-in-out infinite alternate;
+    }
+    .ghost-bob-1 {
+      animation: bob 0.35s ease-in-out infinite alternate;
+    }
+    .ghost-bob-2 {
+      animation: bob 0.35s ease-in-out 0.18s infinite alternate;
+    }
+    @keyframes moveAcross {
+      0% { transform: translateX(-40px); }
+      100% { transform: translateX(980px); }
+    }
+    @keyframes chompTop {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(-34deg); }
+    }
+    @keyframes chompBot {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(34deg); }
+    }
+    @keyframes bob {
+      0% { transform: translateY(-1.5px); }
+      100% { transform: translateY(1.5px); }
+    }
+  .p0 { animation: eat0 8s linear infinite; }
+  @keyframes eat0 {
+    0%, 8.67% { opacity: 1; }
+    8.82%, 96% { opacity: 0; }
+    98.5%, 100% { opacity: 1; }
+  }
+  .p1 { animation: eat1 8s linear infinite; }
+  @keyframes eat1 {
+    0%, 12.60% { opacity: 1; }
+    12.75%, 96% { opacity: 0; }
+    98.5%, 100% { opacity: 1; }
+  }
+  .p2 { animation: eat2 8s linear infinite; }
+  @keyframes eat2 {
+    0%, 16.52% { opacity: 1; }
+    16.67%, 96% { opacity: 0; }
+    98.5%, 100% { opacity: 1; }
+  }
+  .p3 { animation: eat3 8s linear infinite; }
+  @keyframes eat3 {
+    0%, 20.44% { opacity: 1; }
+    20.59%, 96% { opacity: 0; }
+    98.5%, 100% { opacity: 1; }
+  }
+  .p4 { animation: eat4 8s linear infinite; }
+  @keyframes eat4 {
+    0%, 24.36% { opacity: 1; }
+    24.51%, 96% { opacity: 0; }
+    98.5%, 100% { opacity: 1; }
+  }
+  .p5 { animation: eat5 8s linear infinite; }
+  @keyframes eat5 {
+    0%, 28.28% { opacity: 1; }
+    28.43%, 96% { opacity: 0; }
+    98.5%, 100% { opacity: 1; }
+  }
+  .p6 { animation: eat6 8s linear infinite; }
+  @keyframes eat6 {
+    0%, 32.20% { opacity: 1; }
+    32.35%, 96% { opacity: 0; }
+    98.5%, 100% { opacity: 1; }
+  }
+  .p7 { animation: eat7 8s linear infinite; }
+  @keyframes eat7 {
+    0%, 36.12% { opacity: 1; }
+    36.27%, 96% { opacity: 0; }
+    98.5%, 100% { opacity: 1; }
+  }
+  .p8 { animation: eat8 8s linear infinite; }
+  @keyframes eat8 {
+    0%, 40.05% { opacity: 1; }
+    40.20%, 96% { opacity: 0; }
+    98.5%, 100% { opacity: 1; }
+  }
+  .p9 { animation: eat9 8s linear infinite; }
+  @keyframes eat9 {
+    0%, 43.97% { opacity: 1; }
+    44.12%, 96% { opacity: 0; }
+    98.5%, 100% { opacity: 1; }
+  }
+  .p10 { animation: eat10 8s linear infinite; }
+  @keyframes eat10 {
+    0%, 47.89% { opacity: 1; }
+    48.04%, 96% { opacity: 0; }
+    98.5%, 100% { opacity: 1; }
+  }
+  .p11 { animation: eat11 8s linear infinite; }
+  @keyframes eat11 {
+    0%, 51.81% { opacity: 1; }
+    51.96%, 96% { opacity: 0; }
+    98.5%, 100% { opacity: 1; }
+  }
+  .p12 { animation: eat12 8s linear infinite; }
+  @keyframes eat12 {
+    0%, 55.73% { opacity: 1; }
+    55.88%, 96% { opacity: 0; }
+    98.5%, 100% { opacity: 1; }
+  }
+  .p13 { animation: eat13 8s linear infinite; }
+  @keyframes eat13 {
+    0%, 59.65% { opacity: 1; }
+    59.80%, 96% { opacity: 0; }
+    98.5%, 100% { opacity: 1; }
+  }
+  .p14 { animation: eat14 8s linear infinite; }
+  @keyframes eat14 {
+    0%, 63.58% { opacity: 1; }
+    63.73%, 96% { opacity: 0; }
+    98.5%, 100% { opacity: 1; }
+  }
+  .p15 { animation: eat15 8s linear infinite; }
+  @keyframes eat15 {
+    0%, 67.50% { opacity: 1; }
+    67.65%, 96% { opacity: 0; }
+    98.5%, 100% { opacity: 1; }
+  }
+  .p16 { animation: eat16 8s linear infinite; }
+  @keyframes eat16 {
+    0%, 71.42% { opacity: 1; }
+    71.57%, 96% { opacity: 0; }
+    98.5%, 100% { opacity: 1; }
+  }
+  .p17 { animation: eat17 8s linear infinite; }
+  @keyframes eat17 {
+    0%, 75.34% { opacity: 1; }
+    75.49%, 96% { opacity: 0; }
+    98.5%, 100% { opacity: 1; }
+  }
+  .p18 { animation: eat18 8s linear infinite; }
+  @keyframes eat18 {
+    0%, 79.26% { opacity: 1; }
+    79.41%, 96% { opacity: 0; }
+    98.5%, 100% { opacity: 1; }
+  }
+  .p19 { animation: eat19 8s linear infinite; }
+  @keyframes eat19 {
+    0%, 83.18% { opacity: 1; }
+    83.33%, 96% { opacity: 0; }
+    98.5%, 100% { opacity: 1; }
+  }
+  </style>
+
+  <!-- Fondo arcade -->
+  <rect x="2" y="2" width="836" height="126" rx="14" fill="#0D1117" stroke="#1D4ED8" stroke-width="2.5"/>
+  <rect x="8" y="8" width="824" height="114" rx="10" fill="none" stroke="#1E3A8A" stroke-width="1"/>
+
+  <!-- Nombre del curso -->
+  <text x="420" y="40" text-anchor="middle" class="title" filter="url(#glow)">FUNDAMENTOS DE CIENCIA DE DATOS</text>
+
+  <!-- Pista del laberinto -->
+  <line x1="22" y1="60" x2="818" y2="60" stroke="#2563EB" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="22" y1="110" x2="818" y2="110" stroke="#2563EB" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- Puntos y personajes dentro del carril -->
+  <g clip-path="url(#lane-clip)">
+  <circle class="p0" cx="50" cy="85" r="3.8" fill="#FDE68A"/>
+  <circle class="p1" cx="90" cy="85" r="3.8" fill="#FDE68A"/>
+  <circle class="p2" cx="130" cy="85" r="3.8" fill="#FDE68A"/>
+  <circle class="p3" cx="170" cy="85" r="3.8" fill="#FDE68A"/>
+  <circle class="p4" cx="210" cy="85" r="6.5" fill="#FFFFFF"/>
+  <circle class="p5" cx="250" cy="85" r="3.8" fill="#FDE68A"/>
+  <circle class="p6" cx="290" cy="85" r="3.8" fill="#FDE68A"/>
+  <circle class="p7" cx="330" cy="85" r="3.8" fill="#FDE68A"/>
+  <circle class="p8" cx="370" cy="85" r="3.8" fill="#FDE68A"/>
+  <circle class="p9" cx="410" cy="85" r="3.8" fill="#FDE68A"/>
+  <circle class="p10" cx="450" cy="85" r="3.8" fill="#FDE68A"/>
+  <circle class="p11" cx="490" cy="85" r="3.8" fill="#FDE68A"/>
+  <circle class="p12" cx="530" cy="85" r="3.8" fill="#FDE68A"/>
+  <circle class="p13" cx="570" cy="85" r="3.8" fill="#FDE68A"/>
+  <circle class="p14" cx="610" cy="85" r="6.5" fill="#FFFFFF"/>
+  <circle class="p15" cx="650" cy="85" r="3.8" fill="#FDE68A"/>
+  <circle class="p16" cx="690" cy="85" r="3.8" fill="#FDE68A"/>
+  <circle class="p17" cx="730" cy="85" r="3.8" fill="#FDE68A"/>
+  <circle class="p18" cx="770" cy="85" r="3.8" fill="#FDE68A"/>
+  <circle class="p19" cx="810" cy="85" r="3.8" fill="#FDE68A"/>
+
+    <g class="runner">
+      <!-- Pac-Man -->
+      <g transform="translate(0, 85)">
+        <path class="jaw-top" d="M -14,0 A 14,14 0 0,1 14,0 Z" fill="#FFD700"/>
+        <path class="jaw-bot" d="M -14,0 A 14,14 0 0,0 14,0 Z" fill="#FFD700"/>
+        <circle cx="3" cy="-7" r="2" fill="#0D1117"/>
+      </g>
+
+      <!-- Fantasma Rojo (Blinky) -->
+      <g transform="translate(-56, 85)">
+        <g class="ghost-bob-1">
+          <path d="M -12,12 L -12,-2 A 12,12 0 0,1 12,-2 L 12,12 L 8,8 L 4,12 L 0,8 L -4,12 L -8,8 Z" fill="#EF4444"/>
+          <circle cx="-4" cy="-3" r="3.4" fill="#FFFFFF"/>
+          <circle cx="5" cy="-3" r="3.4" fill="#FFFFFF"/>
+          <circle cx="-2.8" cy="-3" r="1.6" fill="#1E3A8A"/>
+          <circle cx="6.2" cy="-3" r="1.6" fill="#1E3A8A"/>
+        </g>
+      </g>
+
+      <!-- Fantasma Cian (Inky) -->
+      <g transform="translate(-98, 85)">
+        <g class="ghost-bob-2">
+          <path d="M -12,12 L -12,-2 A 12,12 0 0,1 12,-2 L 12,12 L 8,8 L 4,12 L 0,8 L -4,12 L -8,8 Z" fill="#22D3EE"/>
+          <circle cx="-4" cy="-3" r="3.4" fill="#FFFFFF"/>
+          <circle cx="5" cy="-3" r="3.4" fill="#FFFFFF"/>
+          <circle cx="-2.8" cy="-3" r="1.6" fill="#1E3A8A"/>
+          <circle cx="6.2" cy="-3" r="1.6" fill="#1E3A8A"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

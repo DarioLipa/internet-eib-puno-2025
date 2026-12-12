@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/pacman-banner.svg" alt="Fundamentos de Ciencia de Datos" width="100%">
+</p>
+
 # Factores asociados a la disponibilidad de internet en locales educativos interculturales bilingües de Puno, 2025
 
 Proyecto integrador de la asignatura **Fundamentos de Ciencia de Datos** — Universidad Privada de Trujillo (UPRIT).
